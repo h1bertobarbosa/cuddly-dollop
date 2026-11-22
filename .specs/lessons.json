@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "promote_threshold": 2,
+  "window_days": 45,
+  "quarantine_threshold": 2,
+  "next_id": 22,
+  "lessons": [
+    {
+      "id": "L-001",
+      "key": "ac_gap::initialize authentication restoration before evaluating protected route guards",
+      "text": "Initialize authentication restoration before evaluating protected-route guards.",
+      "signal": "ac_gap",
+      "scope": "auth",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:AUTH-3 (auth)",
+        "AUTH-3 (auth)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-12T13:15:08Z"
+    },
+    {
+      "id": "L-002",
+      "key": "ac_gap::protected request 401 handling must clear credentials and assert navigation to login",
+      "text": "Protected-request 401 handling must clear credentials and assert navigation to login.",
+      "signal": "ac_gap",
+      "scope": "auth",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:AUTH-4 (auth)",
+        "AUTH-4 (auth)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-12T13:15:08Z"
+    },
+    {
+      "id": "L-003",
+      "key": "ac_gap::pending state tests must assert both action disabling and visible loading feedback",
+      "text": "Pending-state tests must assert both action disabling and visible loading feedback.",
+      "signal": "ac_gap",
+      "scope": "views",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:UI-1 (views)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-11T22:30:01Z"
+    },
+    {
+      "id": "L-004",
+      "key": "ac_gap::responsive criteria require viewport specific assertions for navigation form columns and horizontal overflow",
+      "text": "Responsive criteria require viewport-specific assertions for navigation, form columns, and horizontal overflow.",
+      "signal": "ac_gap",
+      "scope": "ui",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:UI-3 (ui)",
+        "UI-3 (ui)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-12T13:15:08Z"
+    },
+    {
+      "id": "L-005",
+      "key": "ac_gap::ui library adoption criteria require assertions for every specified control category",
+      "text": "UI-library adoption criteria require assertions for every specified control category.",
+      "signal": "ac_gap",
+      "scope": "ui",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:UI-4 (ui)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-11T22:30:01Z"
+    },
+    {
+      "id": "L-006",
+      "key": "ac_gap::accessibility criteria require assertions for labels keyboard focus and contrast states",
+      "text": "Accessibility criteria require assertions for labels, keyboard focus, and contrast states.",
+      "signal": "ac_gap",
+      "scope": "ui",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:UI-5 (ui)",
+        "UI-5 (ui)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-12T13:15:08Z"
+    },
+    {
+      "id": "L-007",
+      "key": "surviving_mutant::validation tests must assert inclusive valid boundaries as well as rejected out of range values",
+      "text": "Validation tests must assert inclusive valid boundaries as well as rejected out-of-range values.",
+      "signal": "surviving_mutant",
+      "scope": "validation",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:M2 (validation)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-11T22:30:01Z"
+    },
+    {
+      "id": "L-008",
+      "key": "ac_gap::configuration tests must assert exact requested asset families and versions",
+      "text": "Configuration tests must assert exact requested asset families and versions.",
+      "signal": "ac_gap",
+      "scope": "config",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:font-family (config)"
+      ],
+      "created": "2026-10-11T22:30:01Z",
+      "last_seen": "2026-10-11T22:30:01Z"
+    },
+    {
+      "id": "L-009",
+      "key": "surviving_mutant::initialize authentication restoration before evaluating protected route guards",
+      "text": "Initialize authentication restoration before evaluating protected-route guards.",
+      "signal": "surviving_mutant",
+      "scope": "auth",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M1 (auth)"
+      ],
+      "created": "2026-10-12T13:15:08Z",
+      "last_seen": "2026-10-12T13:15:08Z"
+    },
+    {
+      "id": "L-010",
+      "key": "surviving_mutant::protected request 401 handling must clear credentials and assert navigation to login",
+      "text": "Protected-request 401 handling must clear credentials and assert navigation to login.",
+      "signal": "surviving_mutant",
+      "scope": "auth",
+      "status": "candidate",
+      "features": [
+        "integracao-backend-vuestic"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "M2 (auth)"
+      ],
+      "created": "2026-10-12T13:15:08Z",
+      "last_seen": "2026-10-12T13:15:08Z"
+    },
+    {
+      "id": "L-011",
+      "key": "ac_gap::assert every required field independently in each responsive presentation",
+      "text": "Assert every required field independently in each responsive presentation.",
+      "signal": "ac_gap",
+      "scope": "frontend",
+      "status": "candidate",
+      "features": [
+        "busca-estoques"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md BEST-05 (frontend)"
+      ],
+      "created": "2026-10-15T12:29:25Z",
+      "last_seen": "2026-10-15T12:29:25Z"
+    },
+    {
+      "id": "L-012",
+      "key": "ac_gap::reset tests must seed and assert every controlled field before accepting an unfiltered request as proof",
+      "text": "Reset tests must seed and assert every controlled field before accepting an unfiltered request as proof.",
+      "signal": "ac_gap",
+      "scope": "frontend",
+      "status": "candidate",
+      "features": [
+        "busca-estoques"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md BEST-10 (frontend)"
+      ],
+      "created": "2026-10-15T12:29:25Z",
+      "last_seen": "2026-10-15T12:29:25Z"
+    },
+    {
+      "id": "L-013",
+      "key": "ac_gap::bidirectional navigation tests must invoke each direction and assert the destination and preserved state",
+      "text": "Bidirectional navigation tests must invoke each direction and assert the destination and preserved state.",
+      "signal": "ac_gap",
+      "scope": "frontend",
+      "status": "candidate",
+      "features": [
+        "busca-estoques"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md BEST-13 (frontend)"
+      ],
+      "created": "2026-10-15T12:29:25Z",
+      "last_seen": "2026-10-15T12:29:25Z"
+    },
+    {
+      "id": "L-014",
+      "key": "ac_gap::teste cada alternativa explicita de entrada de um requisito composto inclusive valores nulos vazios e em branco",
+      "text": "Teste cada alternativa explícita de entrada de um requisito composto, inclusive valores nulos, vazios e em branco.",
+      "signal": "ac_gap",
+      "scope": "frontend-components",
+      "status": "candidate",
+      "features": [
+        "selecao-estoque-sessao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "SSOPT-03 (frontend-components)"
+      ],
+      "created": "2026-10-15T18:32:13Z",
+      "last_seen": "2026-10-15T18:32:13Z"
+    },
+    {
+      "id": "L-015",
+      "key": "ac_gap::afirme a contagem de chamadas ao testar guards que suprimem operacoes concorrentes",
+      "text": "Afirme a contagem de chamadas ao testar guards que suprimem operações concorrentes.",
+      "signal": "ac_gap",
+      "scope": "frontend-components",
+      "status": "candidate",
+      "features": [
+        "selecao-estoque-sessao"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md:64 (frontend-components)",
+        "validation.md:61 (frontend-components)"
+      ],
+      "created": "2026-10-15T18:32:20Z",
+      "last_seen": "2026-10-15T18:32:29Z"
+    },
+    {
+      "id": "L-016",
+      "key": "surviving_mutant::criterios de conjuncao e exigem contrexemplos em cada direcao semeie um registro que satisfaca cada filtro individual e viole o outro e afirme o desfecho vazio senao mutantes que descartam um dos filtros sobrevivem",
+      "text": "Critérios de conjunção E exigem contrexemplos em cada direção: semeie um registro que satisfaça cada filtro individual e viole o outro, e afirme o desfecho vazio, senão mutantes que descartam um dos filtros sobrevivem.",
+      "signal": "surviving_mutant",
+      "scope": "validation",
+      "status": "candidate",
+      "features": [
+        "busca-sessoes"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "validation.md M3 (BSES-25) (validation)"
+      ],
+      "created": "2026-10-15T19:49:27Z",
+      "last_seen": "2026-10-15T19:49:27Z"
+    },
+    {
+      "id": "L-017",
+      "key": "surviving_mutant::jsdom strips edge whitespace from input type email values so trim logic is invisible through v model stub the field as a plain text input to test trimming",
+      "text": "jsdom strips edge whitespace from input[type=email] values, so trim logic is invisible through v-model; stub the field as a plain text input to test trimming.",
+      "signal": "surviving_mutant",
+      "scope": "component-tests",
+      "status": "candidate",
+      "features": [
+        "cadastro-publico"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "F1 / src/views/SignUpView.vue:40 (component-tests)"
+      ],
+      "created": "2026-11-20T19:32:45Z",
+      "last_seen": "2026-11-20T19:32:45Z"
+    },
+    {
+      "id": "L-018",
+      "key": "surviving_mutant::give every fixture edge whitespace when asserting payload trimming so removing a trim actually changes the observed payload",
+      "text": "Give every fixture edge whitespace when asserting payload trimming, so removing a trim actually changes the observed payload.",
+      "signal": "surviving_mutant",
+      "scope": "component-tests",
+      "status": "candidate",
+      "features": [
+        "cadastro-publico"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "F4 / src/views/SignUpView.vue:42 (component-tests)"
+      ],
+      "created": "2026-11-20T19:32:45Z",
+      "last_seen": "2026-11-20T19:32:45Z"
+    },
+    {
+      "id": "L-019",
+      "key": "ac_gap::client side validation specs need one case per enumerated limit email over 320 password over 128 not one case per field",
+      "text": "Client-side validation specs need one case per enumerated limit (email over 320, password over 128), not one case per field.",
+      "signal": "ac_gap",
+      "scope": "component-tests",
+      "status": "candidate",
+      "features": [
+        "cadastro-publico"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "UICAD-03 / src/views/__tests__/SignUpView.spec.ts:74 (component-tests)"
+      ],
+      "created": "2026-11-20T19:32:45Z",
+      "last_seen": "2026-11-20T19:32:45Z"
+    },
+    {
+      "id": "L-020",
+      "key": "ac_gap::never render an http body cast with without validating required fields at the service boundary test the partial body path asserts an error state not nan or undefined",
+      "text": "Never render an HTTP body cast with  without validating required fields at the service boundary; test the partial-body path asserts an error state, not NaN or undefined.",
+      "signal": "ac_gap",
+      "scope": "services/api",
+      "status": "candidate",
+      "features": [
+        "painel-grafico-estoque"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "URES-05 (services/api)"
+      ],
+      "created": "2026-11-21T00:06:23Z",
+      "last_seen": "2026-11-21T00:06:23Z"
+    },
+    {
+      "id": "L-021",
+      "key": "ac_gap::late response guards requestid or unmount are only proven when a test resolves the mocked promise after unmount or supersession and asserts the stale result was discarded",
+      "text": "Late-response guards (requestId or unmount) are only proven when a test resolves the mocked promise after unmount or supersession and asserts the stale result was discarded.",
+      "signal": "ac_gap",
+      "scope": "views",
+      "status": "candidate",
+      "features": [
+        "painel-grafico-estoque"
+      ],
+      "recurrence": 1,
+      "harmful": 0,
+      "evidence": [
+        "URES-07 (views)"
+      ],
+      "created": "2026-11-21T00:06:23Z",
+      "last_seen": "2026-11-21T00:06:23Z"
+    }
+  ]
+}
