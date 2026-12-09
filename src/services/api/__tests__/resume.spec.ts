@@ -47,7 +47,7 @@ describe('stock summary API contract', () => {
     [{ totalLitros: 15 }, 'sem demais campos'],
     [{ totalLitros: 15, preparacoesLitros: 10, saldoLitros: 5 }, 'sem contagens'],
     [{ totalRegistros: '2' }, 'contagem como texto'],
-  ])('rejects an incomplete or malformed summary instead of rendering it', async (body) => {
+  ])('rejects an incomplete or malformed summary instead of rendering it', async (body, _descricao) => {
     fetchMock.mockReturnValueOnce(json(body))
 
     await expect(getEstoqueResumo()).rejects.toMatchObject({
